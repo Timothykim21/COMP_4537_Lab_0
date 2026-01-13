@@ -6,4 +6,5 @@ export const STRINGS = {
     INVALID_INPUT: "Please enter a number between 3 and 7.",
     TITLE: "Memory Game",
     BLANK: "",
+    HASHTAG: "#"
 }
