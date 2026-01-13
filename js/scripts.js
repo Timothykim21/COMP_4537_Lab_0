@@ -14,7 +14,7 @@ class GameButton {
     }
 
     hideNumber() {
-        this.element.innerHTML = "";
+        this.element.innerHTML = STRINGS.BLANK;
     }
 
     revealNumber() {
