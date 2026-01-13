@@ -1,0 +1,36 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    overflow: hidden;
+}
+
+#controls {
+    margin-bottom: 20px;
+    z-index: 100;
+    position: relative;
+}
+
+#buttonArea {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    margin-top: 20px;
+    }
+
+button {
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: 1px solid #333;
+    border-radius: 5px;
+    min-width: 60px;
+    transition: top 0.5s, left 0.5s;
+}
+
+#messageArea {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #d9534f;
+}
